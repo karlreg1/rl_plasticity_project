@@ -8,6 +8,10 @@ dependencies = [
     "gymnasium[mujoco]>=1.4.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
+<<<<<<< HEAD
+=======
+    "stable-baselines3>=2.9.2",
+>>>>>>> 301d437 (started with setup and hyperparameters etc)
     "torch>=2.15.0",
     "torchaudio>=2.11.1",
     "torchvision>=0.29.2",
